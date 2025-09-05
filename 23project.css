@@ -6,11 +6,11 @@ body {
   margin: 0;
 }
 .header {
-    border-bottom: 1px solid #eee;
-    background: #fff;
-    position: sticky;
-    top: 0;
-    z-index: 10;
+  border-bottom: 1px solid #eceaea;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 .topbar {
   display: flex;
@@ -21,30 +21,139 @@ body {
 }
 
 .right-side-logo {
-    font-weight: 700;
-    font-size: 20px;
-    color: #5f3cbe;
+  font-weight: 700;
+  font-size: 20px;
+  color: #5f3cbe;
 }
 
-.links a{
+.links a {
   text-decoration: none;
   color: rgb(40, 37, 37);
 }
 
-.centertop{
-    background-image:;
-    background-repeat: no-repeat;
-    object-fit: contain;
-    height: 60vh;   
-    width: 100wh;
+.centertop {
+  background-image: url("https://theplanetd.com/images/Travel-tips-Category.jpg");
+  background-repeat: no-repeat;
+  object-fit: cover;
+  height: 600px;
+  width: 1200px;
+  margin: 10px;
 }
 
-.centertoppara{
-    color: rgb(0, 0, 0);
+.centertoppara {
+  color: rgb(0, 0, 0);
 }
 
-.centertoppara h2{
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.centertoppara h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+
+.travel-pages1 {
+  display: flex;
+  display: inline-block;
+}
+
+.travel-box1,.travel-box2,.travel-box3 ,.travel-box4,.travel-box5,.travel-box6{
+  margin: 10px;
+  margin-top: 30px;
+  border: 1px solid #7a5d5d;
+  background: #ece9e9;
+  padding: 28px 16px;
+}
+
+.travel-heading a {
+  text-decoration: none;
+  color: rgb(83, 59, 234);
+}
+
+.travel-heading{
+  margin-top: 20px;
+}
+
+.travel-para{
+  margin-top: 20px;
+  line-height: 25px;
+}
+
+.travel-pages2 {
+  display: flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .travel-pages {
+  border-top: 1px solid #eee;
+  background: #fafafa;
+  padding: 28px 16px;
+}
+
+.posts-wrap1 {
+  margin: 28px auto;
+  padding: 0 16px;
+}
+.posts-wrap1 h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.post-card {
+  background-image: url("how-to-travel-on-a-budget-barcelona-solo-travel-1536x1024.avif");
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.thumb1 {
+  height: 440px;
+  background: linear-gradient(90deg, #ddd #eee);
+  border-radius: 6px;
+}
+
+.post-card2 {
+  background-image: url("family-travel-tips-traveling-whith-kids-1536x937\ \(1\).jpg");
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.post-card3 {
+  background-image: url("Best-Travel-Apps-Today-1536x1024.jpg");
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+} */
